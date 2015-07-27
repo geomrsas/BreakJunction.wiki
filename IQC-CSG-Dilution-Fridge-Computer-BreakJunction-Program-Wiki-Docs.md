@@ -28,3 +28,7 @@ First, enter the desired settings into the control fields. Use 1 -> 2mV for the 
 Click run to begin the breaking process. While the program is running, you may click end to end the breaking process and set the voltage back to zero. The breaking process also ends when the calculated conductance drops below the specified final conductance. Each breaking process is saved to a different file in the folder specified in the previous section.
 
 **DO NOT QUIT THE PROGRAM WHILE THE BREAKING PROCESS IS RUNNING**
+
+**NOTE** The maximum output of the dilution fridge 15-channel voltage source is about 2.2mA, if you are performing the breaking process on a device, be sure to either
+* pre-break the junction below the 2.2mA level, or
+* use a voltage source with a higher current output range.
